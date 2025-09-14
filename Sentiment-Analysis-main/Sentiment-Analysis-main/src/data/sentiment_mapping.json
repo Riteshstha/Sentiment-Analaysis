@@ -1,0 +1,5 @@
+{
+"positive": ["joy", "amusement", "approval", "excitement", "gratitude", "love", "optimism", "relief", "pride", "admiration", "desire", "caring"],
+"negative": ["anger", "annoyance", "disappointment", "disapproval", "disgust", "embarrassment", "fear", "grief", "nervousness", "remorse", "sadness"],
+"ambiguous": ["surprise", "realization", "confusion", "curiosity", "neutral"]
+}

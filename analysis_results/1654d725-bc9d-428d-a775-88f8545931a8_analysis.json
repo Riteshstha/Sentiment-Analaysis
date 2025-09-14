@@ -1,0 +1,665 @@
+{
+  "post_info": {
+    "id": "1neza8e",
+    "title": "BOOST THIS ASAP",
+    "author": "Sufficient-Pie-3133",
+    "score": 223,
+    "num_comments": 36,
+    "created_utc": 1757671844.0,
+    "url": "https://www.reddit.com/r/NepalSocial/comments/1neza8e/boost_this_asap/",
+    "selftext": "",
+    "subreddit": "NepalSocial"
+  },
+  "sentiment_analysis": {
+    "post_info": {
+      "id": null,
+      "title": "",
+      "author": null,
+      "score": 0,
+      "num_comments": 36,
+      "url": ""
+    },
+    "title_sentiment": null,
+    "post_text_sentiment": null,
+    "comments_analysis": [
+      {
+        "id": "ndsgm85",
+        "author": "AutoModerator",
+        "text": "thanks for making a submission please use an appropriate flair for better reach and response in case of a nsfw post use sax sux flair and tag it as ns...",
+        "sentiment": "positive",
+        "confidence": 0.5809323347040385,
+        "score": 1
+      },
+      {
+        "id": "ndsh1me",
+        "author": "Major_Match1478",
+        "text": "bala nepali haru le bujdai xa",
+        "sentiment": "neutral",
+        "confidence": 0.6324125113956887,
+        "score": 24
+      },
+      {
+        "id": "ndshxq3",
+        "author": "Electrical_Wolf_4497",
+        "text": "sab lai thaxa uh nepali nai ho vanerw sab party ka jhole haru milerw fake news failairako xan usko against",
+        "sentiment": "neutral",
+        "confidence": 0.41985575771175154,
+        "score": 20
+      },
+      {
+        "id": "ndsjf8y",
+        "author": "Dragon_696996",
+        "text": "boost lamo khutta tanne haru kami chaina indian banaidakyo",
+        "sentiment": "neutral",
+        "confidence": 0.5924847306373024,
+        "score": 9
+      },
+      {
+        "id": "ndslglp",
+        "author": "Brilliant_Ad_1751",
+        "text": "yo bheda haru aafno party ko manche le vanyo bhane guu lai pani haluwa bhanera khancha no offence to guu and haluwa tho",
+        "sentiment": "neutral",
+        "confidence": 0.6469217127391511,
+        "score": 5
+      },
+      {
+        "id": "ndsgwcx",
+        "author": "JunketSignificant645",
+        "text": "original link",
+        "sentiment": "positive",
+        "confidence": 0.5594282815804145,
+        "score": 2
+      },
+      {
+        "id": "ndsjssp",
+        "author": "OpportunityNext4113",
+        "text": "everyone share this upvote this comment this  \nmany people are misinformed and and are being brainwashed",
+        "sentiment": "neutral",
+        "confidence": 0.476690477924834,
+        "score": 1
+      },
+      {
+        "id": "ndspmao",
+        "author": "shoplifterbabe",
+        "text": "paudel ley desh dubauney vayoooo",
+        "sentiment": "neutral",
+        "confidence": 0.6324125113956887,
+        "score": 1
+      },
+      {
+        "id": "ndsq072",
+        "author": "erenbryan",
+        "text": "how to boost this post",
+        "sentiment": "neutral",
+        "confidence": 0.6608435840588789,
+        "score": 1
+      },
+      {
+        "id": "ndtkp6f",
+        "author": "Prestigious-Slip-217",
+        "text": "who cares anyways about these cheap division stuffs ani jo nepali bolcha tyo nepali jack dai pani nepali",
+        "sentiment": "neutral",
+        "confidence": 0.4556758083324663,
+        "score": 1
+      }
+    ],
+    "sentiment_summary": {
+      "positive": 0.9122884930275623,
+      "neutral": 3.6138376753566095,
+      "negative": 0,
+      "total_analyzed": 10
+    },
+    "overall_sentiment": {
+      "sentiment": "neutral",
+      "distribution": {
+        "positive": 0.9122884930275623,
+        "neutral": 3.6138376753566095,
+        "negative": 0
+      },
+      "total_analyzed": 10
+    }
+  },
+  "emotion_analysis": {
+    "post_info": {
+      "id": null,
+      "title": "",
+      "author": null,
+      "score": 0,
+      "num_comments": 36,
+      "url": ""
+    },
+    "title_emotions": null,
+    "post_text_emotions": null,
+    "comments_analysis": [
+      {
+        "id": "ndsgm85",
+        "author": "AutoModerator",
+        "score": 1,
+        "text_preview": "Thanks for making a submission. Please use an appropriate flair for better reach and response. In case of a NSFW post, use \"sax sux\" flair and tag it ...",
+        "emotions": {
+          "fine_emotions": [
+            {
+              "emotion": "gratitude",
+              "confidence": 0.3510347306728363,
+              "emoji": "🙏"
+            }
+          ],
+          "ekman_emotions": [
+            {
+              "emotion": "joy",
+              "confidence": 0.3510347306728363,
+              "source": "mapped"
+            }
+          ],
+          "sentiment": {
+            "sentiment": "ambiguous",
+            "confidence": 0.3540513515472412,
+            "source": "direct",
+            "distribution": {
+              "positive": 0.6585042178630829,
+              "negative": 0.3384791314601898,
+              "ambiguous": 0.3540513515472412
+            },
+            "mapped_scores": {
+              "positive": 0.3510347306728363
+            }
+          },
+          "text_preview": "Thanks for making a submission. Please use an appropriate flair for better reach and response. In case of a NSFW post, use \"sax sux\" flair and tag it as NSFW. Otherwise, the post will be removed.\n\n*I ...",
+          "emotion_count": 1,
+          "ekman_count": 1
+        }
+      },
+      {
+        "id": "ndsh1me",
+        "author": "Major_Match1478",
+        "score": 24,
+        "text_preview": "Bala nepali haru le bujdai xa",
+        "emotions": {
+          "fine_emotions": [
+            {
+              "emotion": "neutral",
+              "confidence": 0.5985138416290283,
+              "emoji": "😐"
+            }
+          ],
+          "ekman_emotions": [],
+          "sentiment": {
+            "sentiment": "ambiguous",
+            "confidence": 0.5985138416290283,
+            "source": "mapped",
+            "distribution": {
+              "positive": 0.3118230402469635,
+              "negative": 0.34702789783477783,
+              "ambiguous": 0.9396629333496094
+            },
+            "mapped_scores": {
+              "ambiguous": 0.5985138416290283
+            }
+          },
+          "text_preview": "Bala nepali haru le bujdai xa",
+          "emotion_count": 1,
+          "ekman_count": 0
+        }
+      },
+      {
+        "id": "ndshxq3",
+        "author": "Electrical_Wolf_4497",
+        "score": 20,
+        "text_preview": "sab lai thaxa uh nepali nai ho vanerw sab party ka jhole haru milerw fake news failairako xan usko against",
+        "emotions": {
+          "fine_emotions": [
+            {
+              "emotion": "neutral",
+              "confidence": 0.6002813577651978,
+              "emoji": "😐"
+            }
+          ],
+          "ekman_emotions": [],
+          "sentiment": {
+            "sentiment": "ambiguous",
+            "confidence": 0.6002813577651978,
+            "source": "mapped",
+            "distribution": {
+              "positive": 0.30332836508750916,
+              "negative": 0.3300139904022217,
+              "ambiguous": 0.9669390916824341
+            },
+            "mapped_scores": {
+              "ambiguous": 0.6002813577651978
+            }
+          },
+          "text_preview": "sab lai thaxa uh nepali nai ho vanerw sab party ka jhole haru milerw fake news failairako xan usko against",
+          "emotion_count": 1,
+          "ekman_count": 0
+        }
+      },
+      {
+        "id": "ndsjf8y",
+        "author": "Dragon_696996",
+        "score": 9,
+        "text_preview": "Boost lamo khutta tanne haru Kami chaina indian banaidakyo",
+        "emotions": {
+          "fine_emotions": [
+            {
+              "emotion": "neutral",
+              "confidence": 0.6138926148414612,
+              "emoji": "😐"
+            }
+          ],
+          "ekman_emotions": [],
+          "sentiment": {
+            "sentiment": "ambiguous",
+            "confidence": 0.6138926148414612,
+            "source": "mapped",
+            "distribution": {
+              "positive": 0.31573596596717834,
+              "negative": 0.3352968990802765,
+              "ambiguous": 0.9628597497940063
+            },
+            "mapped_scores": {
+              "ambiguous": 0.6138926148414612
+            }
+          },
+          "text_preview": "Boost lamo khutta tanne haru Kami chaina indian banaidakyo",
+          "emotion_count": 1,
+          "ekman_count": 0
+        }
+      },
+      {
+        "id": "ndslglp",
+        "author": "Brilliant_Ad_1751",
+        "score": 5,
+        "text_preview": "Yo bheda haru aafno party ko manche le vanyo bhane guu lai pani haluwa bhanera khancha. No offence to guu and haluwa tho.",
+        "emotions": {
+          "fine_emotions": [
+            {
+              "emotion": "neutral",
+              "confidence": 0.4435562193393707,
+              "emoji": "😐"
+            }
+          ],
+          "ekman_emotions": [],
+          "sentiment": {
+            "sentiment": "ambiguous",
+            "confidence": 0.4435562193393707,
+            "source": "mapped",
+            "distribution": {
+              "positive": 0.30810144543647766,
+              "negative": 0.30251991748809814,
+              "ambiguous": 0.8329348862171173
+            },
+            "mapped_scores": {
+              "ambiguous": 0.4435562193393707
+            }
+          },
+          "text_preview": "Yo bheda haru aafno party ko manche le vanyo bhane guu lai pani haluwa bhanera khancha. No offence to guu and haluwa tho.",
+          "emotion_count": 1,
+          "ekman_count": 0
+        }
+      },
+      {
+        "id": "ndsgwcx",
+        "author": "JunketSignificant645",
+        "score": 2,
+        "text_preview": "Original link?",
+        "emotions": {
+          "fine_emotions": [
+            {
+              "emotion": "neutral",
+              "confidence": 0.5128846168518066,
+              "emoji": "😐"
+            },
+            {
+              "emotion": "curiosity",
+              "confidence": 0.33848410844802856,
+              "emoji": "🤔"
+            }
+          ],
+          "ekman_emotions": [
+            {
+              "emotion": "surprise",
+              "confidence": 0.33848410844802856,
+              "source": "mapped"
+            }
+          ],
+          "sentiment": {
+            "sentiment": "ambiguous",
+            "confidence": 0.8513687252998352,
+            "source": "mapped",
+            "distribution": {
+              "positive": 0.30100902915000916,
+              "negative": 0.2891896069049835,
+              "ambiguous": 1.2611700594425201
+            },
+            "mapped_scores": {
+              "ambiguous": 0.8513687252998352
+            }
+          },
+          "text_preview": "Original link?",
+          "emotion_count": 2,
+          "ekman_count": 1
+        }
+      },
+      {
+        "id": "ndsjssp",
+        "author": "OpportunityNext4113",
+        "score": 1,
+        "text_preview": "everyone share this upvote this, comment this.  \nmany people are misinformed and and are being brainwashed.",
+        "emotions": {
+          "fine_emotions": [
+            {
+              "emotion": "neutral",
+              "confidence": 0.48575612902641296,
+              "emoji": "😐"
+            }
+          ],
+          "ekman_emotions": [],
+          "sentiment": {
+            "sentiment": "ambiguous",
+            "confidence": 0.48575612902641296,
+            "source": "mapped",
+            "distribution": {
+              "positive": 0.3085293769836426,
+              "negative": 0.34084486961364746,
+              "ambiguous": 0.8363819420337677
+            },
+            "mapped_scores": {
+              "ambiguous": 0.48575612902641296
+            }
+          },
+          "text_preview": "everyone share this upvote this, comment this.  \nmany people are misinformed and and are being brainwashed.",
+          "emotion_count": 1,
+          "ekman_count": 0
+        }
+      },
+      {
+        "id": "ndspmao",
+        "author": "shoplifterbabe",
+        "score": 1,
+        "text_preview": "Paudel ley desh dubauney vayoooo",
+        "emotions": {
+          "fine_emotions": [
+            {
+              "emotion": "neutral",
+              "confidence": 0.6948414444923401,
+              "emoji": "😐"
+            }
+          ],
+          "ekman_emotions": [],
+          "sentiment": {
+            "sentiment": "ambiguous",
+            "confidence": 0.6948414444923401,
+            "source": "mapped",
+            "distribution": {
+              "positive": 0.3258943259716034,
+              "negative": 0.34804320335388184,
+              "ambiguous": 1.0209039747714996
+            },
+            "mapped_scores": {
+              "ambiguous": 0.6948414444923401
+            }
+          },
+          "text_preview": "Paudel ley desh dubauney vayoooo",
+          "emotion_count": 1,
+          "ekman_count": 0
+        }
+      },
+      {
+        "id": "ndsq072",
+        "author": "erenbryan",
+        "score": 1,
+        "text_preview": "how to boost this post ??",
+        "emotions": {
+          "fine_emotions": [
+            {
+              "emotion": "curiosity",
+              "confidence": 0.46403563022613525,
+              "emoji": "🤔"
+            },
+            {
+              "emotion": "neutral",
+              "confidence": 0.4359573721885681,
+              "emoji": "😐"
+            }
+          ],
+          "ekman_emotions": [
+            {
+              "emotion": "surprise",
+              "confidence": 0.46403563022613525,
+              "source": "mapped"
+            }
+          ],
+          "sentiment": {
+            "sentiment": "ambiguous",
+            "confidence": 0.8999930024147034,
+            "source": "mapped",
+            "distribution": {
+              "positive": 0.2798196077346802,
+              "negative": 0.2944488227367401,
+              "ambiguous": 1.325724571943283
+            },
+            "mapped_scores": {
+              "ambiguous": 0.8999930024147034
+            }
+          },
+          "text_preview": "how to boost this post ??",
+          "emotion_count": 2,
+          "ekman_count": 1
+        }
+      },
+      {
+        "id": "ndtkp6f",
+        "author": "Prestigious-Slip-217",
+        "score": 1,
+        "text_preview": "Who cares anyways about these cheap division stuffs, ani jo Nepali bolcha tyo Nepali, jack dai pani Nepali.",
+        "emotions": {
+          "fine_emotions": [
+            {
+              "emotion": "neutral",
+              "confidence": 0.649391770362854,
+              "emoji": "😐"
+            }
+          ],
+          "ekman_emotions": [],
+          "sentiment": {
+            "sentiment": "ambiguous",
+            "confidence": 0.649391770362854,
+            "source": "mapped",
+            "distribution": {
+              "positive": 0.30280324816703796,
+              "negative": 0.30500560998916626,
+              "ambiguous": 1.0415828824043274
+            },
+            "mapped_scores": {
+              "ambiguous": 0.649391770362854
+            }
+          },
+          "text_preview": "Who cares anyways about these cheap division stuffs, ani jo Nepali bolcha tyo Nepali, jack dai pani Nepali.",
+          "emotion_count": 1,
+          "ekman_count": 0
+        }
+      },
+      {
+        "id": "ndspowe",
+        "author": "shoplifterbabe",
+        "score": 1,
+        "text_preview": "Hahahaha 😂😂",
+        "emotions": {
+          "fine_emotions": [
+            {
+              "emotion": "amusement",
+              "confidence": 0.34676027297973633,
+              "emoji": "😄"
+            }
+          ],
+          "ekman_emotions": [
+            {
+              "emotion": "joy",
+              "confidence": 0.34676027297973633,
+              "source": "mapped"
+            }
+          ],
+          "sentiment": {
+            "sentiment": "positive",
+            "confidence": 0.3566853106021881,
+            "source": "direct",
+            "distribution": {
+              "positive": 0.7034455835819244,
+              "negative": 0.33214133977890015,
+              "ambiguous": 0.31117337942123413
+            },
+            "mapped_scores": {
+              "positive": 0.34676027297973633
+            }
+          },
+          "text_preview": "Hahahaha 😂😂",
+          "emotion_count": 1,
+          "ekman_count": 1
+        }
+      },
+      {
+        "id": "ndsh3qj",
+        "author": "Sufficient-Pie-3133",
+        "score": 3,
+        "text_preview": "https://www.facebook.com/share/p/16w3Hh94t8/?mibextid=wwXIfr",
+        "emotions": {
+          "fine_emotions": [
+            {
+              "emotion": "neutral",
+              "confidence": 0.5063660144805908,
+              "emoji": "😐"
+            }
+          ],
+          "ekman_emotions": [],
+          "sentiment": {
+            "sentiment": "ambiguous",
+            "confidence": 0.5063660144805908,
+            "source": "mapped",
+            "distribution": {
+              "positive": 0.30347779393196106,
+              "negative": 0.3563270568847656,
+              "ambiguous": 0.8465611934661865
+            },
+            "mapped_scores": {
+              "ambiguous": 0.5063660144805908
+            }
+          },
+          "text_preview": "https://www.facebook.com/share/p/16w3Hh94t8/?mibextid=wwXIfr",
+          "emotion_count": 1,
+          "ekman_count": 0
+        }
+      }
+    ],
+    "emotion_summary": {
+      "fine_emotions": {
+        "gratitude": 0.358055425286293,
+        "neutral": 6.319913140535354,
+        "curiosity": 0.8253398156166076,
+        "amusement": 0.3536954784393311
+      },
+      "ekman_emotions": {
+        "joy": 0.7117509037256241,
+        "surprise": 0.8253398156166076
+      },
+      "sentiment_scores": {
+        "ambiguous": 13.50308780491352,
+        "positive": 2.795294006764889,
+        "negative": 2.1903246167302135
+      }
+    },
+    "overall_emotions": {
+      "top_emotions": [
+        {
+          "emotion": "neutral",
+          "score": 6.319913140535354
+        },
+        {
+          "emotion": "curiosity",
+          "score": 0.8253398156166076
+        },
+        {
+          "emotion": "gratitude",
+          "score": 0.358055425286293
+        },
+        {
+          "emotion": "amusement",
+          "score": 0.3536954784393311
+        }
+      ],
+      "all_emotions": [
+        {
+          "emotion": "neutral",
+          "score": 6.319913140535354
+        },
+        {
+          "emotion": "curiosity",
+          "score": 0.8253398156166076
+        },
+        {
+          "emotion": "gratitude",
+          "score": 0.358055425286293
+        },
+        {
+          "emotion": "amusement",
+          "score": 0.3536954784393311
+        }
+      ],
+      "total_analyzed": 12
+    },
+    "overall_ekman": {
+      "top_ekman": [
+        {
+          "emotion": "surprise",
+          "score": 0.8253398156166076
+        },
+        {
+          "emotion": "joy",
+          "score": 0.7117509037256241
+        }
+      ],
+      "dominant_ekman": {
+        "emotion": "surprise",
+        "score": 0.8253398156166076
+      }
+    },
+    "overall_sentiment": {
+      "dominant_sentiment": {
+        "sentiment": "ambiguous",
+        "score": 13.50308780491352,
+        "percentage": 73.03424854085789
+      },
+      "sentiment_distribution": [
+        {
+          "sentiment": "ambiguous",
+          "score": 13.50308780491352,
+          "percentage": 73.03424854085789
+        },
+        {
+          "sentiment": "positive",
+          "score": 2.795294006764889,
+          "percentage": 15.118926884304953
+        },
+        {
+          "sentiment": "negative",
+          "score": 2.1903246167302135,
+          "percentage": 11.846824574837179
+        }
+      ],
+      "sentiment_summary": {
+        "ambiguous": {
+          "score": 13.50308780491352,
+          "percentage": 73.03424854085789
+        },
+        "positive": {
+          "score": 2.795294006764889,
+          "percentage": 15.118926884304953
+        },
+        "negative": {
+          "score": 2.1903246167302135,
+          "percentage": 11.846824574837179
+        }
+      }
+    }
+  },
+  "timestamp": "2025-09-14T14:51:23.494329"
+}

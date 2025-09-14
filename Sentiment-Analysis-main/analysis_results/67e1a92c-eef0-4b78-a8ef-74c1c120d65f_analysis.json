@@ -1,0 +1,187 @@
+{
+  "post_info": {
+    "id": "1n2x9qm",
+    "title": "EV is not safe ?",
+    "author": "arunshah240",
+    "score": 30,
+    "num_comments": 20,
+    "created_utc": 1756439573.0,
+    "url": "https://www.reddit.com/r/NepalSocial/comments/1n2x9qm/ev_is_not_safe/",
+    "selftext": "",
+    "subreddit": "NepalSocial"
+  },
+  "analysis": {
+    "post_info": {
+      "id": null,
+      "title": "",
+      "author": null,
+      "score": 0,
+      "num_comments": 20,
+      "url": ""
+    },
+    "title_sentiment": null,
+    "post_text_sentiment": null,
+    "comments_analysis": [
+      {
+        "id": "nb99elx",
+        "author": "AutoModerator",
+        "text": "thanks for making a submission please use an appropriate flair for better reach and response in case of a nsfw post use sax sux flair and tag it as ns...",
+        "sentiment": "positive",
+        "confidence": 0.5809323347040385,
+        "score": 1
+      },
+      {
+        "id": "nb9a0q3",
+        "author": "the_aaryaveer64",
+        "text": "directly ev vanda pani the driver should be more aware since its an ev the pickup is good and can accelerate way faster than the petrol one so if some...",
+        "sentiment": "positive",
+        "confidence": 0.7683255288762603,
+        "score": 69
+      },
+      {
+        "id": "nb9d6zw",
+        "author": "Loose-Mission102",
+        "text": "diesel micro chalauni guru le ekkai choti road ma ev chala paxi yesto hunxa diesel vehicele ko steering ali heavy feel hunxa ev ko vanda  vibrations p...",
+        "sentiment": "neutral",
+        "confidence": 0.4986146707709509,
+        "score": 25
+      },
+      {
+        "id": "nb9cc5k",
+        "author": "That-Rain-5929",
+        "text": "pertrol ra diesel wala micro ma full automatic transmission ra good pickup diyo vaney yehi taal hunxa",
+        "sentiment": "positive",
+        "confidence": 0.8361763179006181,
+        "score": 14
+      },
+      {
+        "id": "nb9e1vo",
+        "author": "Non_Conformist000",
+        "text": "when a petrol or diesel vehicle happens to be in an accident noone specifically mentions that it was petroldiesel vehicle why so much beef with electr...",
+        "sentiment": "neutral",
+        "confidence": 0.6042931441021352,
+        "score": 6
+      },
+      {
+        "id": "nb99uuq",
+        "author": "SuchWillingness3800",
+        "text": "khaja khana gako thiyo rey",
+        "sentiment": "neutral",
+        "confidence": 0.6324125113956887,
+        "score": 5
+      },
+      {
+        "id": "nb9c5hi",
+        "author": "Excellent-Book-1735",
+        "text": "aaja ev ma bholi tv ma",
+        "sentiment": "neutral",
+        "confidence": 0.5648345165417882,
+        "score": 9
+      },
+      {
+        "id": "nb9gw5o",
+        "author": "LankyBandit79",
+        "text": "driver said",
+        "sentiment": "neutral",
+        "confidence": 0.7505422941391507,
+        "score": 3
+      },
+      {
+        "id": "nba6q7l",
+        "author": "trytobefool",
+        "text": "the mentality of the driver is the problem",
+        "sentiment": "neutral",
+        "confidence": 0.6091094256517283,
+        "score": 2
+      },
+      {
+        "id": "nb9h1my",
+        "author": "miracle_weaver",
+        "text": "skill issue",
+        "sentiment": "neutral",
+        "confidence": 0.6283189253040149,
+        "score": 1
+      },
+      {
+        "id": "nb9iuu0",
+        "author": "firstcacique",
+        "text": "skill issues",
+        "sentiment": "neutral",
+        "confidence": 0.438896906668769,
+        "score": 1
+      },
+      {
+        "id": "nba3xj1",
+        "author": "Nep_Guy",
+        "text": "a small diagnostic report from the cars ecu could provide the details before the cars accident\nmanufactures have been equipping ecus in most vehicles ...",
+        "sentiment": "positive",
+        "confidence": 0.4948212964275056,
+        "score": 1
+      },
+      {
+        "id": "nbad6l4",
+        "author": "Narrow-Confidence-55",
+        "text": "lol no ev is absolutely safe",
+        "sentiment": "positive",
+        "confidence": 0.9497152073781046,
+        "score": 1
+      },
+      {
+        "id": "nbak5qn",
+        "author": "You_yes_",
+        "text": "the driver is lying",
+        "sentiment": "neutral",
+        "confidence": 0.6718770468408134,
+        "score": 1
+      },
+      {
+        "id": "nbavqjv",
+        "author": "Actual_Chocolate2044",
+        "text": "skill issue",
+        "sentiment": "neutral",
+        "confidence": 0.6283189253040149,
+        "score": 1
+      },
+      {
+        "id": "nbgf60d",
+        "author": "mukesh_foo",
+        "text": "nothin is safe",
+        "sentiment": "positive",
+        "confidence": 0.7049989858431562,
+        "score": 1
+      },
+      {
+        "id": "nb9psv2",
+        "author": "PoetConscious6161",
+        "text": "driver ko guff ho no way they driving in 40 at highway mu ji haru le dallu sorhakhutte satdobato nac wala bato mai chalauchan 80 jasto ma",
+        "sentiment": "neutral",
+        "confidence": 0.646492091008549,
+        "score": 27
+      },
+      {
+        "id": "nbad4vc",
+        "author": "Narrow-Confidence-55",
+        "text": "because they cant afford it",
+        "sentiment": "neutral",
+        "confidence": 0.6182768720957186,
+        "score": 1
+      }
+    ],
+    "sentiment_summary": {
+      "positive": 3.467975736903747,
+      "neutral": 5.833589863858657,
+      "negative": 0,
+      "total_analyzed": 18
+    },
+    "overall_sentiment": {
+      "sentiment": "neutral",
+      "distribution": {
+        "positive": 3.467975736903747,
+        "neutral": 5.833589863858657,
+        "negative": 0
+      },
+      "total_analyzed": 18
+    }
+  },
+  "timestamp": "2025-08-30T22:57:43.111982"
+}

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion Mapping Visualization</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .emotion-card {
+            transition: all 0.3s ease;
+        }
+        .emotion-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .mapping-line {
+            position: relative;
+        }
+        .mapping-line::after {
+            content: '';
+            position: absolute;
+            right: -10px;
+            top: 50%;
+            width: 0;
+            height: 0;
+            border-left: 8px solid #6366f1;
+            border-top: 5px solid transparent;
+            border-bottom: 5px solid transparent;
+            transform: translateY(-50%);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <h1 class="text-4xl font-bold text-gray-800 mb-4">🧠 Emotion Analysis Mapping</h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Comprehensive visualization of how 28 fine-grained emotions map to 6 Ekman basic emotions and 3 sentiment categories
+            </p>
+        </div>
+
+        <!-- Statistics Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                <div class="text-3xl font-bold text-purple-600 mb-2">28</div>
+                <div class="text-gray-600">Fine-Grained Emotions</div>
+                <div class="text-sm text-gray-500 mt-2">Detailed emotional states</div>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                <div class="text-3xl font-bold text-blue-600 mb-2">6</div>
+                <div class="text-gray-600">Ekman Basic Emotions</div>
+                <div class="text-sm text-gray-500 mt-2">Universal emotion categories</div>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                <div class="text-3xl font-bold text-green-600 mb-2">3</div>
+                <div class="text-gray-600">Sentiment Categories</div>
+                <div class="text-sm text-gray-500 mt-2">Positive, Negative, Ambiguous</div>
+            </div>
+        </div>
+
+        <!-- Mapping Visualization -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-8 text-center">Emotion Hierarchy & Mapping</h2>
+            
+            <!-- Ekman to Fine-Grained Mapping -->
+            <div class="space-y-8">
+                <!-- Joy Category -->
+                <div class="border-l-4 border-yellow-400 pl-6">
+                    <div class="flex items-center mb-4">
+                        <div class="text-4xl mr-4">😊</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-yellow-600">Joy</h3>
+                            <p class="text-sm text-gray-500">Positive emotions and happiness</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3">
+                        <div class="emotion-card bg-yellow-50 border border-yellow-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😊</div>
+                            <div class="text-sm font-medium text-yellow-700">joy</div>
+                        </div>
+                        <div class="emotion-card bg-yellow-50 border border-yellow-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😄</div>
+                            <div class="text-sm font-medium text-yellow-700">amusement</div>
+                        </div>
+                        <div class="emotion-card bg-yellow-50 border border-yellow-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">👍</div>
+                            <div class="text-sm font-medium text-yellow-700">approval</div>
+                        </div>
+                        <div class="emotion-card bg-yellow-50 border border-yellow-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">🎉</div>
+                            <div class="text-sm font-medium text-yellow-700">excitement</div>
+                        </div>
+                        <div class="emotion-card bg-yellow-50 border border-yellow-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">🙏</div>
+                            <div class="text-sm font-medium text-yellow-700">gratitude</div>
+                        </div>
+                        <div class="emotion-card bg-yellow-50 border border-yellow-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">❤️</div>
+                            <div class="text-sm font-medium text-yellow-700">love</div>
+                        </div>
+                        <div class="emotion-card bg-yellow-50 border border-yellow-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">🌟</div>
+                            <div class="text-sm font-medium text-yellow-700">optimism</div>
+                        </div>
+                        <div class="emotion-card bg-yellow-50 border border-yellow-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😌</div>
+                            <div class="text-sm font-medium text-yellow-700">relief</div>
+                        </div>
+                        <div class="emotion-card bg-yellow-50 border border-yellow-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😤</div>
+                            <div class="text-sm font-medium text-yellow-700">pride</div>
+                        </div>
+                        <div class="emotion-card bg-yellow-50 border border-yellow-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">🌟</div>
+                            <div class="text-sm font-medium text-yellow-700">admiration</div>
+                        </div>
+                        <div class="emotion-card bg-yellow-50 border border-yellow-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😍</div>
+                            <div class="text-sm font-medium text-yellow-700">desire</div>
+                        </div>
+                        <div class="emotion-card bg-yellow-50 border border-yellow-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">🤗</div>
+                            <div class="text-sm font-medium text-yellow-700">caring</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Anger Category -->
+                <div class="border-l-4 border-red-400 pl-6">
+                    <div class="flex items-center mb-4">
+                        <div class="text-4xl mr-4">😠</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-red-600">Anger</h3>
+                            <p class="text-sm text-gray-500">Irritation and frustration</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                        <div class="emotion-card bg-red-50 border border-red-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😠</div>
+                            <div class="text-sm font-medium text-red-700">anger</div>
+                        </div>
+                        <div class="emotion-card bg-red-50 border border-red-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😤</div>
+                            <div class="text-sm font-medium text-red-700">annoyance</div>
+                        </div>
+                        <div class="emotion-card bg-red-50 border border-red-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">👎</div>
+                            <div class="text-sm font-medium text-red-700">disapproval</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sadness Category -->
+                <div class="border-l-4 border-blue-400 pl-6">
+                    <div class="flex items-center mb-4">
+                        <div class="text-4xl mr-4">😢</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-blue-600">Sadness</h3>
+                            <p class="text-sm text-gray-500">Sorrow and disappointment</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
+                        <div class="emotion-card bg-blue-50 border border-blue-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😢</div>
+                            <div class="text-sm font-medium text-blue-700">sadness</div>
+                        </div>
+                        <div class="emotion-card bg-blue-50 border border-blue-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😞</div>
+                            <div class="text-sm font-medium text-blue-700">disappointment</div>
+                        </div>
+                        <div class="emotion-card bg-blue-50 border border-blue-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😳</div>
+                            <div class="text-sm font-medium text-blue-700">embarrassment</div>
+                        </div>
+                        <div class="emotion-card bg-blue-50 border border-blue-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😭</div>
+                            <div class="text-sm font-medium text-blue-700">grief</div>
+                        </div>
+                        <div class="emotion-card bg-blue-50 border border-blue-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😔</div>
+                            <div class="text-sm font-medium text-blue-700">remorse</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fear Category -->
+                <div class="border-l-4 border-purple-400 pl-6">
+                    <div class="flex items-center mb-4">
+                        <div class="text-4xl mr-4">😨</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-purple-600">Fear</h3>
+                            <p class="text-sm text-gray-500">Anxiety and nervousness</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="emotion-card bg-purple-50 border border-purple-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😨</div>
+                            <div class="text-sm font-medium text-purple-700">fear</div>
+                        </div>
+                        <div class="emotion-card bg-purple-50 border border-purple-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😰</div>
+                            <div class="text-sm font-medium text-purple-700">nervousness</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Surprise Category -->
+                <div class="border-l-4 border-orange-400 pl-6">
+                    <div class="flex items-center mb-4">
+                        <div class="text-4xl mr-4">😮</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-orange-600">Surprise</h3>
+                            <p class="text-sm text-gray-500">Wonder and curiosity</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                        <div class="emotion-card bg-orange-50 border border-orange-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😮</div>
+                            <div class="text-sm font-medium text-orange-700">surprise</div>
+                        </div>
+                        <div class="emotion-card bg-orange-50 border border-orange-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">💡</div>
+                            <div class="text-sm font-medium text-orange-700">realization</div>
+                        </div>
+                        <div class="emotion-card bg-orange-50 border border-orange-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">🤔</div>
+                            <div class="text-sm font-medium text-orange-700">confusion</div>
+                        </div>
+                        <div class="emotion-card bg-orange-50 border border-orange-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">🤔</div>
+                            <div class="text-sm font-medium text-orange-700">curiosity</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Disgust Category -->
+                <div class="border-l-4 border-green-400 pl-6">
+                    <div class="flex items-center mb-4">
+                        <div class="text-4xl mr-4">🤢</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-green-600">Disgust</h3>
+                            <p class="text-sm text-gray-500">Revulsion and aversion</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 gap-3">
+                        <div class="emotion-card bg-green-50 border border-green-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">🤢</div>
+                            <div class="text-sm font-medium text-green-700">disgust</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Neutral Category -->
+                <div class="border-l-4 border-gray-400 pl-6">
+                    <div class="flex items-center mb-4">
+                        <div class="text-4xl mr-4">😐</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-600">Neutral</h3>
+                            <p class="text-sm text-gray-500">Balanced emotional state</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 gap-3">
+                        <div class="emotion-card bg-gray-50 border border-gray-200 rounded-lg p-3 text-center">
+                            <div class="text-2xl mb-1">😐</div>
+                            <div class="text-sm font-medium text-gray-700">neutral</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sentiment Mapping -->
+        <div class="bg-white rounded-2xl shadow-xl p-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-8 text-center">Sentiment Classification</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Positive Sentiment -->
+                <div class="text-center">
+                    <div class="bg-green-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <span class="text-3xl">😊</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-green-600 mb-4">Positive</h3>
+                    <div class="space-y-2">
+                        <div class="bg-green-50 border border-green-200 rounded-lg p-2 text-sm text-green-700">joy, amusement, approval</div>
+                        <div class="bg-green-50 border border-green-200 rounded-lg p-2 text-sm text-green-700">excitement, gratitude, love</div>
+                        <div class="bg-green-50 border border-green-200 rounded-lg p-2 text-sm text-green-700">optimism, relief, pride</div>
+                        <div class="bg-green-50 border border-green-200 rounded-lg p-2 text-sm text-green-700">admiration, desire, caring</div>
+                    </div>
+                </div>
+
+                <!-- Negative Sentiment -->
+                <div class="text-center">
+                    <div class="bg-red-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <span class="text-3xl">😢</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-red-600 mb-4">Negative</h3>
+                    <div class="space-y-2">
+                        <div class="bg-red-50 border border-red-200 rounded-lg p-2 text-sm text-red-700">anger, annoyance</div>
+                        <div class="bg-red-50 border border-red-200 rounded-lg p-2 text-sm text-red-700">disappointment, disapproval</div>
+                        <div class="bg-red-50 border border-red-200 rounded-lg p-2 text-sm text-red-700">disgust, embarrassment</div>
+                        <div class="bg-red-50 border border-red-200 rounded-lg p-2 text-sm text-red-700">fear, grief, nervousness</div>
+                        <div class="bg-red-50 border border-red-200 rounded-lg p-2 text-sm text-red-700">remorse, sadness</div>
+                    </div>
+                </div>
+
+                <!-- Ambiguous Sentiment -->
+                <div class="text-center">
+                    <div class="bg-gray-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <span class="text-3xl">🤔</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-600 mb-4">Ambiguous</h3>
+                    <div class="space-y-2">
+                        <div class="bg-gray-50 border border-gray-200 rounded-lg p-2 text-sm text-gray-700">surprise, realization</div>
+                        <div class="bg-gray-50 border border-gray-200 rounded-lg p-2 text-sm text-gray-700">confusion, curiosity</div>
+                        <div class="bg-gray-50 border border-gray-200 rounded-lg p-2 text-sm text-gray-700">neutral</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="text-center mt-8">
+            <a href="/" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                ← Back to Analysis
+            </a>
+        </div>
+    </div>
+</body>
+</html>
